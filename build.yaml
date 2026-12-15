@@ -7,5 +7,7 @@ include:
   - board: harper_v2_right
   - board: harper_left
     shield: settings_reset
+    cmake-args: -DCONFIG_ZMK_LED_WIDGETS=n -DCONFIG_ZMK_BEHAVIOR_INDICATORS=n
   - board: harper_right
     shield: settings_reset
+    cmake-args: -DCONFIG_ZMK_LED_WIDGETS=n -DCONFIG_ZMK_BEHAVIOR_INDICATORS=n
